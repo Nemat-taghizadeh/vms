@@ -1,36 +1,39 @@
+# Python
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Video recordings
+recordings/
+*.mp4
+*.avi
+
+# Temporary
+*.tmp
+*.cache
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Environment
 .env
-venv/
-.venv/
-
-recordings/
-logs/
-
-.vscode/
-.idea/
-
-*.mp4
-*.avi
-
-.idea/
-__pycache__/
-*.pyc
-recordings/
-
-.venv/
-venv/
-
-__pycache__/
-*.pyc
-
-.idea/
-.vscode/
-
-recordings/
-logs/
-
-*.mp4
-*.avi
