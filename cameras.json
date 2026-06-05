@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Camera 3",
+        "ip": "192.168.1.23",
+        "rtsp": "rtsp://admin:admin123@192.168.1.23/ch1/main/av_stream",
+        "username": "",
+        "password": "",
+        "status": "unknown",
+        "online": false,
+        "recording": false,
+        "motion": false
+    },
+    {
+        "name": "Camera 2",
+        "ip": "192.168.1.21",
+        "rtsp": "rtsp://admin:admin123@192.168.1.21/ch1/main/av_stream",
+        "username": "",
+        "password": "",
+        "status": "unknown",
+        "online": false,
+        "recording": false,
+        "motion": false
+    }
+]
